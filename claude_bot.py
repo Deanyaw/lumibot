@@ -3,9 +3,9 @@ from slack_bolt import App
 from slack_bolt.adapter.socket_mode import SocketModeHandler
 import anthropic
 
-SLACK_BOT_TOKEN = "xoxb-your-bot-token"
-SLACK_APP_TOKEN = "xapp-your-app-token"
-ANTHROPIC_API_KEY = "sk-ant-your-api-key"
+SLACK_BOT_TOKEN = os.environ["SLACK_BOT_TOKEN"]
+SLACK_APP_TOKEN = os.environ["SLACK_APP_TOKEN"]
+ANTHROPIC_API_KEY = os.environ["ANTHROPIC_API_KEY"]
 
 app = App(token=SLACK_BOT_TOKEN)
 client = anthropic.Anthropic(api_key=ANTHROPIC_API_KEY)
